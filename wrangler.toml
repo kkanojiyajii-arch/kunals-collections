@@ -1,0 +1,12 @@
+name = "kunals-collections-private-store"
+main = "worker.js"
+compatibility_date = "2026-12-15"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "kunal-collections-db"
+database_id = "a2a2e349-46ad-477e-ad78-3d391863e2e3"
