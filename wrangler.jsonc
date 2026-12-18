@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kunal-collections-store",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-18",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "kunal-collections-db",
+      "database_id": "a2a2e349-46ad-477e-ad78-3d391863e2e3",
+      "migrations_dir": "migrations"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "kunal-collections-store",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "db:migrate": "wrangler d1 migrations apply kunal-collections-db --remote",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
