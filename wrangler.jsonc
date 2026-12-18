@@ -1,6 +1,7 @@
+
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "kunal-collections-store",
+  "name": "kunals-collections",
   "main": "src/index.js",
   "compatibility_date": "2026-12-18",
   "assets": {
